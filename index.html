@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DailyHabit+ - Project Presentation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="presentation-container">
+    <!-- Navigation -->
+    <nav class="slide-nav">
+      <div class="nav-dots"></div>
+      <div class="nav-controls">
+        <button class="nav-btn prev" onclick="changeSlide(-1)">← Prev</button>
+        <span class="slide-counter"><span id="current">1</span> / <span id="total">8</span></span>
+        <button class="nav-btn next" onclick="changeSlide(1)">Next →</button>
+      </div>
+    </nav>
+
+    <!-- Slide 1: Title -->
+    <div class="slide active" data-slide="1">
+      <div class="slide-content title-slide">
+        <div class="title-icon">🎯</div>
+        <h1 class="main-title">DailyHabit+</h1>
+        <p class="subtitle">Your Daily Habit Tracker</p>
+        <div class="title-tagline">Building Better Habits, One Day at a Time</div>
+        <div class="team-badge">CPIT-405 Group Project</div>
+      </div>
+    </div>
+
+    <!-- Slide 2: Problem Statement -->
+    <div class="slide" data-slide="2">
+      <div class="slide-content">
+        <h2 class="slide-title">The Problem</h2>
+        <div class="problem-grid">
+          <div class="problem-card">
+            <div class="problem-icon">📝</div>
+            <h3>Hard to Track</h3>
+            <p>People struggle to consistently track their daily habits and routines</p>
+          </div>
+          <div class="problem-card">
+            <div class="problem-icon">📊</div>
+            <h3>No Visibility</h3>
+            <p>Lack of visual feedback makes it difficult to see progress over time</p>
+          </div>
+          <div class="problem-card">
+            <div class="problem-icon">💪</div>
+            <h3>Low Motivation</h3>
+            <p>Without encouragement, it's easy to give up on building new habits</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 3: Solution -->
+    <div class="slide" data-slide="3">
+      <div class="slide-content">
+        <h2 class="slide-title">Our Solution</h2>
+        <div class="solution-hero">
+          <div class="solution-icon">✨</div>
+          <p class="solution-text">DailyHabit+ is a modern web application that helps users create, track, and maintain daily habits with beautiful visualizations and motivational support.</p>
+        </div>
+        <div class="features-preview">
+          <div class="feature-badge">📱 Simple UI</div>
+          <div class="feature-badge">📈 Statistics</div>
+          <div class="feature-badge">💬 Daily Quotes</div>
+          <div class="feature-badge">🔒 Secure</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 4: Core Features -->
+    <div class="slide" data-slide="4">
+      <div class="slide-content">
+        <h2 class="slide-title">Core Features</h2>
+        <div class="features-grid">
+          <div class="feature-item">
+            <div class="feature-number">01</div>
+            <h3>Full CRUD Operations</h3>
+            <p>Create, Read, Update, and Delete habits effortlessly</p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-number">02</div>
+            <h3>Daily Tracking</h3>
+            <p>Mark habits as complete with a simple click</p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-number">03</div>
+            <h3>Visual Statistics</h3>
+            <p>Pie charts and bar graphs show your progress</p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-number">04</div>
+            <h3>User Authentication</h3>
+            <p>Secure sign up, sign in, and profile management</p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-number">05</div>
+            <h3>Protected Routes</h3>
+            <p>Only authenticated users can access the app</p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-number">06</div>
+            <h3>Motivational Quotes</h3>
+            <p>Daily inspiration from ZenQuotes & AdviceSlip APIs</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 5: Technology Stack -->
+    <div class="slide" data-slide="5">
+      <div class="slide-content">
+        <h2 class="slide-title">Technology Stack</h2>
+        <div class="tech-stack">
+          <div class="tech-category">
+            <h3>Frontend</h3>
+            <div class="tech-items">
+              <div class="tech-badge">React 18</div>
+              <div class="tech-badge">Vite</div>
+              <div class="tech-badge">React Router</div>
+              <div class="tech-badge">Chart.js</div>
+              <div class="tech-badge">Framer Motion</div>
+            </div>
+          </div>
+          <div class="tech-category">
+            <h3>Backend</h3>
+            <div class="tech-items">
+              <div class="tech-badge">Supabase</div>
+              <div class="tech-badge">PostgreSQL</div>
+              <div class="tech-badge">Row Level Security</div>
+            </div>
+          </div>
+          <div class="tech-category">
+            <h3>APIs</h3>
+            <div class="tech-items">
+              <div class="tech-badge">ZenQuotes API</div>
+              <div class="tech-badge">AdviceSlip API</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 6: Architecture -->
+    <div class="slide" data-slide="6">
+      <div class="slide-content">
+        <h2 class="slide-title">Project Architecture</h2>
+        <div class="architecture-diagram">
+          <div class="arch-layer">
+            <div class="arch-box frontend">
+              <h4>Frontend (React)</h4>
+              <div class="arch-components">
+                <span>Components</span>
+                <span>Pages</span>
+                <span>Context</span>
+              </div>
+            </div>
+            <div class="arch-arrow">↓</div>
+            <div class="arch-box api">
+              <h4>API Layer</h4>
+              <div class="arch-components">
+                <span>Supabase Client</span>
+                <span>External APIs</span>
+              </div>
+            </div>
+            <div class="arch-arrow">↓</div>
+            <div class="arch-box backend">
+              <h4>Backend (Supabase)</h4>
+              <div class="arch-components">
+                <span>Authentication</span>
+                <span>Database</span>
+                <span>Security (RLS)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 7: Key Highlights -->
+    <div class="slide" data-slide="7">
+      <div class="slide-content">
+        <h2 class="slide-title">Key Highlights</h2>
+        <div class="highlights-list">
+          <div class="highlight-item">
+            <div class="highlight-icon">✅</div>
+            <div>
+              <h3>Well-Structured Code</h3>
+              <p>Reusable components, clean architecture, and best practices</p>
+            </div>
+          </div>
+          <div class="highlight-item">
+            <div class="highlight-icon">🎨</div>
+            <div>
+              <h3>Beautiful UI/UX</h3>
+              <p>Modern dark theme with smooth animations and responsive design</p>
+            </div>
+          </div>
+          <div class="highlight-item">
+            <div class="highlight-icon">🔐</div>
+            <div>
+              <h3>Secure & Scalable</h3>
+              <p>Row Level Security, protected routes, and proper authentication</p>
+            </div>
+          </div>
+          <div class="highlight-item">
+            <div class="highlight-icon">📱</div>
+            <div>
+              <h3>Fully Responsive</h3>
+              <p>Works perfectly on desktop, tablet, and mobile devices</p>
+            </div>
+          </div>
+          <div class="highlight-item">
+            <div class="highlight-icon">♿</div>
+            <div>
+              <h3>Accessible</h3>
+              <p>Semantic HTML, ARIA labels, and keyboard navigation</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 8: Team & Demo -->
+    <div class="slide" data-slide="8">
+      <div class="slide-content">
+        <h2 class="slide-title">Team Members</h2>
+        <div class="team-grid">
+          <div class="team-member">
+            <div class="member-icon">👨‍💼</div>
+            <h3>Abdulaziz Alzahrani</h3>
+            <p class="member-role">Project Manager & UI Developer</p>
+            <p class="member-tasks">Page layouts, Navigation, Protected routes</p>
+          </div>
+          <div class="team-member">
+            <div class="member-icon">👨‍💻</div>
+            <h3>Ali Binyamin</h3>
+            <p class="member-role">API & Logic Developer</p>
+            <p class="member-tasks">Habit CRUD, Authentication, API Integration</p>
+          </div>
+          <div class="team-member">
+            <div class="member-icon">🎨</div>
+            <h3>Elyas Bahassan</h3>
+            <p class="member-role">Extra Features Developer</p>
+            <p class="member-tasks">Charts, Animations, Testing & Polishing</p>
+          </div>
+          <div class="team-member">
+            <div class="member-icon">📝</div>
+            <h3>Ahmed Aljohani</h3>
+            <p class="member-role">Documentation & Presentation</p>
+            <p class="member-tasks">Presentation slides, Documentation, README files</p>
+          </div>
+        </div>
+        <div class="demo-section">
+          <div class="demo-badge">🚀 Live Demo Available</div>
+          <p class="demo-text">Thank you for your attention!</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
